@@ -1,0 +1,314 @@
+/* ===========================
+   GLOBAL VARIABLES
+=========================== */
+:root {
+    --primary: #4c3ef7;
+    --primary-dark: #2f25b2;
+    --accent: #f7c24b;
+    --danger: #f45b69;
+    --muted: #f5f6fb;
+    --card: #ffffff;
+    --card-border: #e1e4f2;
+    --text: #1f2a37;
+    --text-muted: #6c728d;
+}
+
+/* ===========================
+   GLOBAL RESET
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+body {
+    background: var(--muted);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 24px auto;
+}
+
+/* ===========================
+   TOP NAVBAR
+=========================== */
+.topbar {
+    background: #fff;
+    border-bottom: 1px solid var(--card-border);
+    padding: 16px 0;
+}
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h2 {
+    color: var(--primary-dark);
+}
+
+.topbar nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.topbar nav a:hover,
+.topbar nav a.active {
+    color: var(--primary);
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn.primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn.primary:hover {
+    background: var(--primary-dark);
+}
+
+.btn.danger {
+    background: var(--danger);
+    color: white;
+}
+
+.btn.danger:hover {
+    opacity: 0.8;
+}
+
+/* ===========================
+   CARD
+=========================== */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* ===========================
+   TABLE STYLE (Admin)
+=========================== */
+table {
+    width: 100%;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid var(--card-border);
+}
+
+table th {
+    background: #f8f8ff;
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--card-border);
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:hover {
+    background: #f6f8ff;
+}
+
+/* ===========================
+   LOGIN FORM
+=========================== */
+.center {
+    max-width: 420px;
+    margin: 120px auto;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d6d9e6;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--primary);
+}
+
+.alert {
+    background: #ffe2e2;
+    padding: 10px;
+    border-radius: 8px;
+    color: #a12323;
+    margin-bottom: 10px;
+}
+
+/* ===========================
+   ADMIN DASHBOARD CARDS
+=========================== */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.dashboard .card {
+    text-align: center;
+    padding: 25px;
+}
+
+/* ===========================
+   CHAT PAGE STYLING
+=========================== */
+.messages-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    height: calc(100vh - 80px);
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid var(--card-border);
+}
+
+.chat-sidebar {
+    background: #fff;
+    padding: 16px;
+    border-right: 1px solid var(--card-border);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.chat-search input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #d6d9e6;
+}
+
+.chat-list a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.chat-item {
+    display: flex;
+    padding: 12px;
+    border-radius: 12px;
+    background: #f9fafb;
+    cursor: pointer;
+    border: 1px solid var(--card-border);
+    gap: 12px;
+    align-items: center;
+}
+
+.chat-item:hover {
+    background: #eef2ff;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-weight: bold;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CHAT BODY */
+.chat-area {
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    padding: 20px;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.chat-body {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.msg {
+    padding: 12px 18px;
+    border-radius: 12px;
+    max-width: 60%;
+    font-size: 15px;
+}
+
+.msg.me {
+    background: var(--primary);
+    color: white;
+    align-self: flex-end;
+}
+
+.msg.you {
+    background: #eef0ff;
+    color: #333;
+    align-self: flex-start;
+}
+
+.msg-time {
+    font-size: 0.8rem;
+    color: #999;
+    margin-top: -8px;
+}
+
+/* SEND BOX */
+.chat-input-box {
+    display: flex;
+    gap: 10px;
+    padding: 18px;
+    border-top: 1px solid var(--card-border);
+}
+
+.chat-input-box input {
+    flex: 1;
+    border-radius: 30px;
+}
+
+.send-btn {
+    width: 48px;
+    height: 48px;
+    background: var(--primary);
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+.send-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: white;
+}

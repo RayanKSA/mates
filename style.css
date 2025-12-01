@@ -1,0 +1,608 @@
+:root {
+  --primary: #4c3ef7;
+  --primary-dark: #2f25b2;
+  --accent: #f7c24b;
+  --danger: #f45b69;
+  --muted: #f5f6fb;
+  --card: #ffffff;
+  --card-border: #e1e4f2;
+  --text: #1f2a37;
+  --text-muted: #6c728d;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--muted);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.container {
+  width: 80%;
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.profile-header {
+  background-color:var(--primary);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.profile-header h3 {
+  margin: 0;
+}
+
+.profile-info {
+  margin: 20px 0;
+}
+section .profile-info,.section{
+    background: #e9ecef;
+      padding: 15px;
+      border-radius: 8px;
+      flex: 1 1 calc(33% - 20px);
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+}
+.section ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.section ul li {
+  margin: 5px 5px;
+  background-color:cornflowerblue ;
+  border-radius: 12px;
+  padding: 2px 2px 2px 2px;
+
+}
+
+section h4{
+  color: #172b4d;
+}
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid var(--card-border);
+  padding: 16px 0;
+}
+
+.topbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.topbar h2 {
+  margin: 0;
+  color: var(--primary-dark);
+  font-size: 1.2rem;
+}
+
+.topbar nav {
+  display: flex;
+  gap: 18px;
+}
+
+.topbar nav a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 600;
+  padding-bottom: 6px;
+  position: relative;
+}
+
+.topbar nav a:hover,
+.topbar nav a:focus {
+  color: var(--primary);
+}
+
+.dashboard {
+  background: #fff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.teammate-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.teammate-card {
+  background: #e9ecef;
+  padding: 15px;
+  border-radius: 8px;
+  flex: 1 1 calc(33% - 20px);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.teammate-card h5 {
+  margin: 0 0 10px;
+}
+
+.invite-button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.invite-button:hover {
+  background: #45a049;
+}
+
+.card {
+  background: var(--card);
+  padding: 24px;
+  border-radius: 20px;
+  border: 1px solid var(--card-border);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.center {
+  margin: 80px auto;
+  max-width: 420px;
+  padding: 28px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e6eef8;
+  border-radius: 6px;
+  margin: 8px 0;
+  outline: none;
+}
+
+label {
+  font-weight: 600;
+  margin-top: 8px;
+  display: block;
+  color:var(--text);
+}
+
+
+button {
+  background: var(--primary);
+  color: #fff;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  margin: auto;
+  display: block;
+}
+.view-profile{
+background: var(--primary);
+  color: #fff;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  margin: auto;
+  display: block;
+  text-decoration: none;
+}
+
+.alert {
+  background: #ffe8e8;
+  color: #8b1f1f;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+fieldset {
+  border: 1px solid #eef4ff;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+legend {
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.user-card {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #eef4ff;
+  background: linear-gradient(180deg, #fff, #fbfdff);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-weight: 700;
+}
+
+p {
+  margin: 6px 0;
+}
+
+a {
+  color: var(--primary);
+}
+
+.muted-text {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.dashboard-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(260px, 1fr);
+  gap: 24px;
+  padding: 40px 0 60px;
+}
+
+.dashboard-left,
+.dashboard-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.welcome-card {
+  background: linear-gradient(135deg, #f8f7ff, #ffffff);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.welcome-card h1 {
+  font-size: 2rem;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.suggestion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.suggestion-card {
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
+  padding: 18px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-top .candidate-meta {
+  flex: 1;
+}
+
+.avatar-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(76, 62, 247, 0.1);
+  color: var(--primary-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.score-pill {
+  margin-left: auto;
+  background: rgba(76, 62, 247, 0.12);
+  color: var(--primary-dark);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.card-actions {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  text-decoration: none;
+}
+
+button.btn,
+a.btn {
+  margin: 0;
+  width: auto;
+}
+
+.btn.primary {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(76, 62, 247, 0.2);
+}
+
+.btn.primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn.secondary {
+  background: rgba(76, 62, 247, 0.1);
+  color: var(--primary-dark);
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 1px solid var(--card-border);
+  color: var(--primary);
+}
+
+.btn.accept {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn.full-width {
+  width: 100%;
+}
+
+.tip-card {
+  background: #fff8eb;
+}
+
+.tip-warning {
+  border-color: #ffd58f;
+}
+
+.tip-success {
+  background: #f4f8ff;
+  border-color: #d5def8;
+}
+
+.status-card h3 {
+  font-size: 1.4rem;
+}
+
+.invitations-card .invite-actions {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0 18px;
+}
+
+.link-arrow {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.link-arrow:hover {
+  text-decoration: underline;
+}
+
+.page-header {
+  margin: 12px 0 24px;
+}
+
+.filter-card {
+  margin-bottom: 24px;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filter-field.align-bottom {
+  align-self: flex-end;
+}
+
+.search-button {
+  height: 44px;
+}
+
+.results-section {
+  margin-bottom: 60px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.result-card {
+  background: #fff;
+  border-radius: 22px;
+  padding: 22px;
+  border: 1px solid var(--card-border);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.status-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: #eef2ff;
+  color: var(--primary-dark);
+}
+
+.status-available {
+  background: #e9f8f1;
+  color: #1f9254;
+}
+
+.status-looking {
+  background: #fff3d4;
+  color: #b38704;
+}
+
+.status-in-team {
+  background: #ffe4e8;
+  color: #c7253e;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.soft-green {
+  background: #e9f8f1;
+  color: #1f9254;
+}
+
+.soft-purple {
+  background: rgba(76, 62, 247, 0.15);
+  color: var(--primary-dark);
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.card-footer > * {
+  flex: 1;
+}
+
+.card-footer .btn {
+  width: 100%;
+}
+
+.compatibility {
+  font-size: 0.85rem;
+}
+
+.btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.empty-state {
+  padding: 24px;
+  border: 1px dashed var(--card-border);
+  border-radius: 16px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.site-footer {
+  text-align: center;
+  padding: 32px 16px 48px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 960px) {
+  .dashboard-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-actions,
+  .card-actions {
+    flex-direction: column;
+  align-items: stretch;
+  }
+
+  .btn.full-width {
+    width: 100%;
+  }
+
+  .card-footer {
+    flex-direction: column;
+  }
+
+  .result-card {
+    padding: 18px;
+  }
+}

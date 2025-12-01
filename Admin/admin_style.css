@@ -1,0 +1,241 @@
+/* ================================================
+   ADMIN PANEL – FULL PROFESSIONAL DESIGN  
+================================================ */
+
+/* MAIN COLORS */
+:root {
+    --primary: #4c3ef7;
+    --primary-dark: #2f25b2;
+    --danger: #ff5b5b;
+    --success: #1dd1a1;
+    --muted: #f5f6fb;
+    --sidebar-bg: #ffffff;
+    --card-bg: #ffffff;
+    --text: #1f2a37;
+    --border: #e6e7f2;
+    --hover: #eef2ff;
+    --shadow: rgba(0, 0, 0, 0.08);
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+/* PAGE LAYOUT */
+body {
+    background: var(--muted);
+    display: flex;
+}
+
+/* SIDEBAR */
+.admin-sidebar {
+    width: 240px;
+    height: 100vh;
+    background: var(--sidebar-bg);
+    border-right: 1px solid var(--border);
+    padding-top: 30px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.admin-sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 800;
+    color: var(--primary-dark);
+}
+
+.admin-sidebar a {
+    display: flex;
+    align-items: center;
+    padding: 14px 22px;
+    text-decoration: none;
+    color: #5a6175;
+    font-weight: 600;
+    gap: 12px;
+    font-size: 15px;
+    transition: 0.25s;
+}
+
+.admin-sidebar a i,
+.admin-sidebar a .ti {
+    font-size: 21px;
+}
+
+.admin-sidebar a:hover,
+.admin-sidebar a.active {
+    background: var(--hover);
+    color: var(--primary);
+}
+
+/* MAIN CONTENT */
+.admin-content {
+    margin-left: 240px;
+    padding: 40px;
+    width: calc(100% - 240px);
+}
+
+/* PAGE TITLE */
+.page-title {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: var(--text);
+}
+
+/* DASHBOARD GRID */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.dashboard-card {
+    background: var(--card-bg);
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 14px var(--shadow);
+    transition: 0.25s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px var(--shadow);
+}
+
+.dashboard-card h3 {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--primary-dark);
+}
+
+/* TABLE */
+.table-box {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #f8f8ff;
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-weight: 700;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:hover {
+    background: #fafaff;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.btn.primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn.primary:hover {
+    background: var(--primary-dark);
+}
+
+.btn.danger {
+    background: var(--danger);
+    color: white;
+}
+
+.btn.danger:hover {
+    opacity: 0.85;
+}
+
+/* BADGES */
+.badge {
+    padding: 4px 10px;
+    font-size: 13px;
+    border-radius: 25px;
+    font-weight: 700;
+}
+
+.badge.green {
+    background: #d4fbe9;
+    color: #129f62;
+}
+
+.badge.red {
+    background: #ffe2e2;
+    color: #c92a2a;
+}
+
+.badge.blue {
+    background: #e1e7ff;
+    color: #3c4bf7;
+}
+
+/* INPUTS */
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #d8dbe8;
+    width: 100%;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--primary);
+}
+
+/* CARDS */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* SCROLL */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c8c8dd;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f5;
+}
